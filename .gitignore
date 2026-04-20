@@ -1,0 +1,33 @@
+.env
+.env.*
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+myvenv/
+.venv/
+venv/
+env/
+
+# Django / app local files
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
